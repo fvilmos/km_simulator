@@ -1,3 +1,7 @@
+##########################################
+# Kimematic utilitis
+#Author: https://github.com/fvilmos
+##########################################
 import numpy as np
 
 class LidarSimulator:
